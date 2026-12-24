@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>nicer</title>
+
+    <style>
+    body {
+      font-family: monospace,system-ui;
+      background-color: #232323;
+      margin-left: 2rem;
+      font-weight: 400;
+    }
+
+    .navbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1rem 1.5rem;
+      background-color: #2F2F2F;
+    }
+    .navbar a {
+      text-decoration: none;
+    }
+    .name {
+        color: whitesmoke;
+        font-size: 1.25rem;
+        font-weight: 600;
+    }
+    p {
+        color: #F1F1F1;
+        max-width: 70ch;
+        margin:0px;
+    }
+    div {
+        background-color: #2F2F2F;
+        padding: 0.5rem 1rem;
+        display:flex;
+        margin-top: 1rem;
+        flex-direction: row;
+        justify-content: left;
+        align-items: center;
+        gap: 1rem;
+    }
+    .pfp {
+        width: 80px;
+        aspect-ratio: 1/1;
+        object-fit: cover;
+        align-self: flex-start;
+        flex-shrink: 0
+    }
+    .logo {
+        width: 40px;
+        aspect-ratio: 1/1;
+        object-fit: contain;
+        align-self: flex-start;
+        flex-shrink: 0;
+    }
+
+
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="navbar" aria-label="Primary">
+          <a class="name" href="">nicer</a>
+          <a class="name" href="mailto:cuberandcoder1@proton.me">contact</a>
+        </nav>
+      </header>
+    <div>
+        <img class="pfp"src="https://avatars.githubusercontent.com/u/224828247?s=400&u=88ae5143e84983fa7dae5fc21a29ac4c7caa5e1e&v=4"alt="my pfp">
+        <p>
+            Hey! I'm Nicer, not my real name obviously, it's just my online acronym.
+            I like coding in python, playing minecraft, watching youtube, and that kind of stuff. This is my first webpage and it will be my portfolio, when i make some cool stuff.        </p>
+    </div>
+    <div>
+        <a href="https://discord.com/users/1090297713389735976" target="_blank">
+        <img class="logo" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWOa8CLoGYC0SNRfr7MMXcNVpiAYPXxa24E1ZjdNCAqyOIn2z1HoKMiKo&s=10" alt="dc logo" >
+        </a>
+    </div>
+</body>
+</html>
